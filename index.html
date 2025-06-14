@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project Clerk - Reimagine Spreadsheets for an AI-Native World</title>
+    <title>Clerk - Reimagine Spreadsheets for an AI-Native World</title>
     <style>
         * {
             margin: 0;
@@ -57,7 +57,7 @@
             100% { transform: translate(40px, 40px); }
         }
 
-        /* Floating geometric shapes */
+        /* Floating geometric shapes with glow */
         .floating-shapes {
             position: fixed;
             width: 100%;
@@ -70,6 +70,7 @@
             position: absolute;
             border: 1px solid rgba(255, 255, 255, 0.1);
             animation: float 8s ease-in-out infinite;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
         }
 
         .shape:nth-child(1) {
@@ -79,6 +80,7 @@
             left: 10%;
             border-radius: 50%;
             animation-delay: 0s;
+            box-shadow: 0 0 30px rgba(99, 102, 241, 0.2);
         }
 
         .shape:nth-child(2) {
@@ -88,6 +90,7 @@
             right: 15%;
             transform: rotate(45deg);
             animation-delay: 2s;
+            box-shadow: 0 0 25px rgba(139, 92, 246, 0.2);
         }
 
         .shape:nth-child(3) {
@@ -97,6 +100,7 @@
             left: 20%;
             clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
             animation-delay: 4s;
+            box-shadow: 0 0 35px rgba(236, 72, 153, 0.2);
         }
 
         .shape:nth-child(4) {
@@ -106,6 +110,7 @@
             right: 30%;
             border-radius: 50%;
             animation-delay: 6s;
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
         }
 
         @keyframes float {
@@ -113,7 +118,7 @@
             50% { transform: translateY(-30px) rotate(10deg); opacity: 0.6; }
         }
 
-        /* Navigation with enhanced effects */
+        /* Navigation with glow effects */
         nav {
             position: fixed;
             top: 0;
@@ -123,6 +128,7 @@
             z-index: 1000;
             border-bottom: 1px solid rgba(255, 255, 255, 0.05);
             transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
         }
 
         .nav-container {
@@ -140,10 +146,12 @@
             color: #ffffff;
             letter-spacing: -0.02em;
             transition: all 0.3s ease;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
         }
 
         .logo:hover {
             transform: scale(1.05);
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
         }
 
         .nav-links {
@@ -170,11 +178,13 @@
             height: 1px;
             background: #ffffff;
             transition: width 0.3s ease;
+            box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
         }
 
         .nav-links a:hover {
             color: #ffffff;
             transform: translateY(-2px);
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
         }
 
         .nav-links a:hover::after {
@@ -192,6 +202,7 @@
             transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
             position: relative;
             overflow: hidden;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
         }
 
         .nav-cta::before {
@@ -208,14 +219,14 @@
         .nav-cta:hover {
             background: #f0f0f0;
             transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 30px rgba(255, 255, 255, 0.3);
         }
 
         .nav-cta:hover::before {
             left: 100%;
         }
 
-        /* Hero Section with 3D transforms */
+        /* Hero Section with enhanced glow */
         .hero {
             min-height: 100vh;
             display: flex;
@@ -261,6 +272,7 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
+            text-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
         }
 
         .hero .highlight::after {
@@ -272,6 +284,7 @@
             height: 2px;
             background: linear-gradient(90deg, transparent, #ffffff, transparent);
             animation: highlightGlow 2s ease-in-out infinite alternate;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
         }
 
         @keyframes highlightGlow {
@@ -320,6 +333,7 @@
             transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
             position: relative;
             overflow: hidden;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
         }
 
         .btn-primary::before {
@@ -337,7 +351,7 @@
         .btn-primary:hover {
             background: #f0f0f0;
             transform: translateY(-3px);
-            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 40px rgba(255, 255, 255, 0.3);
         }
 
         .btn-primary:hover::before {
@@ -355,6 +369,7 @@
             font-size: 1rem;
             transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
             position: relative;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
         }
 
         .btn-secondary::before {
@@ -373,14 +388,14 @@
         .btn-secondary:hover {
             border-color: rgba(255, 255, 255, 0.4);
             transform: translateY(-3px);
-            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 35px rgba(255, 255, 255, 0.15);
         }
 
         .btn-secondary:hover::before {
             transform: scaleX(1);
         }
 
-        /* UI Comparison Section with enhanced animations */
+        /* UI Comparison Section with glow borders */
         .ui-comparison {
             padding: 6rem 2rem;
             max-width: 1200px;
@@ -396,6 +411,7 @@
             opacity: 0;
             transform: translateY(30px);
             transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
         }
 
         .section-title.visible {
@@ -449,6 +465,7 @@
             transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
             position: relative;
             overflow: hidden;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
         }
 
         .ui-mockup::before {
@@ -465,6 +482,7 @@
         .ui-mockup:hover {
             transform: translateY(-5px);
             border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
         }
 
         .ui-mockup:hover::before {
@@ -474,6 +492,34 @@
         .old-ui {
             background: #1a1a1a;
             border-color: rgba(255, 255, 255, 0.05);
+            position: relative;
+        }
+
+        .old-ui::after {
+            content: '';
+            position: absolute;
+            top: 1px;
+            left: 1px;
+            right: 1px;
+            bottom: 1px;
+            border-radius: 7px;
+            border: 2px solid transparent;
+            background: linear-gradient(
+                45deg,
+                #4b5563,
+                #6b7280,
+                #9ca3af,
+                #d1d5db,
+                #4b5563
+            ) border-box;
+            background-size: 400% 400%;
+            animation: gradientBorderShift 6s ease infinite;
+            mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            mask-composite: xor;
+            -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            z-index: -1;
+            opacity: 0.4;
         }
 
         .old-ui .ui-element {
@@ -482,11 +528,12 @@
             margin: 8px 0;
             border-radius: 2px;
             animation: oldUIFlicker 3s ease-in-out infinite;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
         }
 
         @keyframes oldUIFlicker {
-            0%, 100% { opacity: 0.7; }
-            50% { opacity: 0.4; }
+            0%, 100% { opacity: 0.7; box-shadow: 0 0 10px rgba(255, 255, 255, 0.05); }
+            50% { opacity: 0.4; box-shadow: 0 0 15px rgba(255, 255, 255, 0.1); }
         }
 
         .old-ui .ui-buttons {
@@ -500,6 +547,46 @@
             width: 60px;
             height: 20px;
             border-radius: 2px;
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.05);
+        }
+
+        /* Enhanced new UI with animated gradient border */
+        .new-ui {
+            position: relative;
+        }
+
+        .new-ui::after {
+            content: '';
+            position: absolute;
+            top: 1px;
+            left: 1px;
+            right: 1px;
+            bottom: 1px;
+            border-radius: 7px;
+            border: 2px solid transparent;
+            background: linear-gradient(
+                45deg,
+                #6366f1,
+                #8b5cf6,
+                #ec4899,
+                #f59e0b,
+                #10b981,
+                #6366f1
+            ) border-box;
+            background-size: 400% 400%;
+            animation: gradientBorderShift 6s ease infinite;
+            mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            mask-composite: xor;
+            -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            z-index: -1;
+            opacity: 0.6;
+        }
+
+        @keyframes gradientBorderShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
         }
 
         .new-ui .ui-element {
@@ -508,11 +595,12 @@
             margin: 12px 0;
             border-radius: 4px;
             animation: newUIGlow 4s ease-in-out infinite;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
         }
 
         @keyframes newUIGlow {
-            0%, 100% { opacity: 0.6; }
-            50% { opacity: 1; }
+            0%, 100% { opacity: 0.6; box-shadow: 0 0 10px rgba(255, 255, 255, 0.1); }
+            50% { opacity: 1; box-shadow: 0 0 20px rgba(255, 255, 255, 0.2); }
         }
 
         .new-ui .ai-suggestion {
@@ -525,16 +613,19 @@
             color: #a0a0a0;
             animation: aiPulse 2s ease-in-out infinite;
             position: relative;
+            box-shadow: 0 0 15px rgba(99, 102, 241, 0.1);
         }
 
         @keyframes aiPulse {
             0%, 100% { 
                 background: rgba(255, 255, 255, 0.05);
                 border-color: rgba(255, 255, 255, 0.1);
+                box-shadow: 0 0 15px rgba(99, 102, 241, 0.1);
             }
             50% { 
                 background: rgba(255, 255, 255, 0.08);
                 border-color: rgba(255, 255, 255, 0.2);
+                box-shadow: 0 0 25px rgba(99, 102, 241, 0.2);
             }
         }
 
@@ -544,7 +635,7 @@
             line-height: 1.6;
         }
 
-        /* Features Section with enhanced animations */
+        /* Features Section with enhanced glow effects */
         .features {
             padding: 6rem 2rem;
             max-width: 1000px;
@@ -564,6 +655,17 @@
             opacity: 0;
             transform: translateX(-50px);
             transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+            padding: 1.5rem;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.01);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .feature:hover {
+            background: rgba(255, 255, 255, 0.02);
+            border-color: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+            transform: translateY(-5px);
         }
 
         .feature.visible {
@@ -582,6 +684,7 @@
             padding-top: 0.2rem;
             position: relative;
             min-width: 40px;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
         }
 
         .feature-number::after {
@@ -593,6 +696,7 @@
             height: 1px;
             background: rgba(255, 255, 255, 0.2);
             transition: width 0.8s ease 0.3s;
+            box-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
         }
 
         .feature.visible .feature-number::after {
@@ -604,6 +708,7 @@
             font-weight: 600;
             margin-bottom: 0.8rem;
             letter-spacing: -0.01em;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
         }
 
         .feature-content p {
@@ -611,13 +716,14 @@
             line-height: 1.7;
         }
 
-        /* Demo Section with interactive elements */
+        /* Demo Section with enhanced glow */
         .demo {
             padding: 6rem 2rem;
             background: rgba(255, 255, 255, 0.01);
             border-top: 1px solid rgba(255, 255, 255, 0.05);
             border-bottom: 1px solid rgba(255, 255, 255, 0.05);
             position: relative;
+            box-shadow: inset 0 0 50px rgba(255, 255, 255, 0.02);
         }
 
         .demo::before {
@@ -653,6 +759,7 @@
             opacity: 0;
             transform: translateY(30px);
             transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
         }
 
         .demo-preview.visible {
@@ -669,6 +776,39 @@
             height: 100%;
             background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.03), transparent);
             animation: demoScan 4s infinite;
+        }
+
+        /* Add glowing border effect to demo */
+        .demo-preview::after {
+            content: '';
+            position: absolute;
+            top: 1px;
+            left: 1px;
+            right: 1px;
+            bottom: 1px;
+            border-radius: 7px;
+            border: 1px solid transparent;
+            background: linear-gradient(
+                135deg,
+                rgba(99, 102, 241, 0.3),
+                rgba(139, 92, 246, 0.3),
+                rgba(236, 72, 153, 0.3),
+                rgba(245, 158, 11, 0.3)
+            ) border-box;
+            background-size: 300% 300%;
+            animation: demoBorderGlow 8s ease infinite;
+            mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            mask-composite: xor;
+            -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            z-index: -1;
+            opacity: 0.4;
+        }
+
+        @keyframes demoBorderGlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
         }
 
         @keyframes demoScan {
@@ -700,11 +840,13 @@
         .demo-ai {
             color: #ffffff;
             opacity: 0.9;
+            text-shadow: 0 0 10px rgba(99, 102, 241, 0.3);
         }
 
         .demo-suggestion {
             color: #a0a0a0;
             font-style: italic;
+            text-shadow: 0 0 8px rgba(139, 92, 246, 0.2);
         }
 
         .demo-result {
@@ -714,6 +856,7 @@
             border-radius: 4px;
             margin-top: 0.5rem;
             position: relative;
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.1);
         }
 
         .demo-result::before {
@@ -723,15 +866,19 @@
             top: 0;
             width: 3px;
             height: 100%;
-            background: linear-gradient(to bottom, #ffffff, transparent);
+            background: linear-gradient(to bottom, #10b981, transparent);
             border-radius: 2px;
+            box-shadow: 0 0 5px #10b981;
         }
 
-        /* CTA Section */
+        /* CTA Section with glow */
         .cta-section {
             padding: 6rem 2rem;
             text-align: center;
             position: relative;
+            background: rgba(255, 255, 255, 0.01);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: inset 0 0 50px rgba(255, 255, 255, 0.02);
         }
 
         .cta-content {
@@ -740,6 +887,7 @@
             opacity: 0;
             transform: translateY(30px);
             transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+            position: relative;
         }
 
         .cta-content.visible {
@@ -752,6 +900,7 @@
             font-weight: 600;
             margin-bottom: 1rem;
             letter-spacing: -0.02em;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
         }
 
         .cta-section p {
@@ -760,11 +909,13 @@
             line-height: 1.6;
         }
 
-        /* Footer */
+        /* Footer with subtle glow */
         footer {
             border-top: 1px solid rgba(255, 255, 255, 0.05);
             padding: 2rem;
             text-align: center;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
         }
 
         .footer-content {
@@ -772,6 +923,7 @@
             margin: 0 auto;
             color: #505050;
             font-size: 0.9rem;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
         }
 
         /* Responsive Design */
@@ -828,7 +980,7 @@
                 <li><a href="#demo">Demo</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
-            <a href="#" class="nav-cta">Early Access</a>
+            <a href="early-access.html" class="nav-cta">Early Access</a>
         </div>
     </nav>
 
@@ -838,7 +990,7 @@
             <h1>Reimagine spreadsheets for an <span class="highlight">AI-native world</span></h1>
             <p class="hero-subtitle">Not just another Excel clone. A fundamentally new experience with cleaner UI, intuitive workflows, and AI deeply integrated into every interaction.</p>
             <div class="hero-buttons">
-                <a href="#" class="btn-primary">Get Started</a>
+                <a href="early-access.html" class="btn-primary">Get Started</a>
                 <a href="#demo" class="btn-secondary">See Demo</a>
             </div>
         </div>
@@ -866,7 +1018,7 @@
                 <p>Cluttered toolbars, overwhelming menus, steep learning curves. Built for the desktop era.</p>
             </div>
             <div class="comparison-item">
-                <h3>Project Clerk</h3>
+                <h3>Clerk Spreadsheet</h3>
                 <div class="ui-mockup new-ui">
                     <div class="ui-element"></div>
                     <div class="ai-suggestion">💡 AI suggests: =SUM(A1:A10)</div>
@@ -933,14 +1085,14 @@
         <div class="cta-content">
             <h2>Ready to experience the future?</h2>
             <p>Join thousands of professionals who are already transforming their data workflows with AI-native spreadsheets.</p>
-            <a href="#" class="btn-primary">Request Early Access</a>
+            <a href="early-access.html" class="btn-primary">Request Early Access</a>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
         <div class="footer-content">
-            <p>© 2025 Project Clerk. Reimagining spreadsheets for an AI-native world.</p>
+            <p>© 2025 Clerk. Reimagining spreadsheets for an AI-native world.</p>
         </div>
     </footer>
 
