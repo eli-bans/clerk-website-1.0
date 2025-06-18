@@ -438,43 +438,54 @@
         </div>
     </div>
 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
     <script>
-        document.getElementById('early-access-form').addEventListener('submit', function(e) {
+        const supabase = window.supabase.createClient(
+          'https://fqkhatclpsoughbseocz.supabase.co',
+          'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZxa2hhdGNscHNvdWdoYnNlb2N6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTAyNjUxNjIsImV4cCI6MjA2NTg0MTE2Mn0.MCS0CfH1SEey3oxo0zynYFrhQRBBHlagbOGu5IWwthw'
+        );
+
+        document.getElementById('early-access-form').addEventListener('submit', async function(e) {
             e.preventDefault();
-            
-            // Get form data
+
             const formData = new FormData(this);
             const name = formData.get('name');
             const email = formData.get('email');
-            
-            // Basic validation
+
             if (!name || !email) {
                 alert('Please fill in all fields');
                 return;
             }
-            
-            // Simulate form submission
+
             const submitBtn = document.querySelector('.submit-btn');
             submitBtn.textContent = 'Submitting...';
             submitBtn.disabled = true;
-            
-            // Simulate API call
-            setTimeout(() => {
-                // Hide form content and show success state
-                document.querySelector('.form-content').style.display = 'none';
-                document.getElementById('success-state').classList.add('active');
-                
-                console.log('Form submitted:', { name, email });
-            }, 1500);
+
+            const { data, error } = await supabase
+              .from('user_list')
+              .insert([{ fullname: name, email: email, secret_key: 'clerk-early-access-2025-sk' }]);
+
+            if (error) {
+                console.error('Error inserting data:', error);
+                alert('There was an error. Please try again.');
+                submitBtn.textContent = 'Submit';
+                submitBtn.disabled = false;
+                return;
+            }
+
+            document.querySelector('.form-content').style.display = 'none';
+            document.getElementById('success-state').classList.add('active');
+            console.log('Form submitted:', data);
         });
 
-        // Add subtle parallax effect to gradient
+        // Optional parallax effect
         document.addEventListener('mousemove', (e) => {
             const x = (e.clientX / window.innerWidth) * 100;
             const y = (e.clientY / window.innerHeight) * 100;
-            
             const gradient = document.querySelector('.gradient-background');
-            gradient.style.backgroundPosition = `${x/10}% ${y/10}%`;
+            if (gradient) {
+                gradient.style.backgroundPosition = `${x / 10}% ${y / 10}%`;
+            }
         });
     </script>
 </body>
