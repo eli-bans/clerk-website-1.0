@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clerk - Reimagine Spreadsheets for an AI-Native World</title>
+    <title>Clerk - Built for how you think, not how Excel works.</title>
     <style>
         * {
             margin: 0;
@@ -268,28 +268,56 @@
         .hero .highlight {
             color: #ffffff;
             position: relative;
-            background: linear-gradient(135deg, #ffffff 0%, #a0a0a0 100%);
+            background: linear-gradient(
+                45deg,
+                #6366f1,
+                #8b5cf6,
+                #ec4899,
+                #f59e0b,
+                #10b981,
+                #6366f1
+            );
+            background-size: 300% 300%;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
-            text-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+            animation: gradientShift 4s ease infinite;
+            display: inline-block;
         }
 
         .hero .highlight::after {
             content: '';
             position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            height: 2px;
-            background: linear-gradient(90deg, transparent, #ffffff, transparent);
-            animation: highlightGlow 2s ease-in-out infinite alternate;
-            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+            bottom: -3px;
+            left: 5%;
+            right: 5%;
+            height: 3px;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                rgba(255, 255, 255, 0.8),
+                transparent
+            );
+            animation: underlineSlide 3s ease-in-out infinite;
+            border-radius: 2px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
         }
 
-        @keyframes highlightGlow {
-            0% { opacity: 0.3; }
-            100% { opacity: 0.8; }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes underlineSlide {
+            0%, 100% { 
+                transform: scaleX(0.8);
+                opacity: 0.4;
+            }
+            50% { 
+                transform: scaleX(1);
+                opacity: 1;
+            }
         }
 
         .hero-subtitle {
@@ -987,21 +1015,21 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
-            <h1>Reimagine spreadsheets for an <span class="highlight">AI-native world</span></h1>
-            <p class="hero-subtitle">Not just another Excel clone. A fundamentally new experience with cleaner UI, intuitive workflows, and AI deeply integrated into every interaction.</p>
+            <h1><span class="highlight">Built for how you think, not how Excel works.</span></h1>
+            <p class="hero-subtitle">This isn't Excel with a facelift. It's a whole new way to work with data—clean, smart, and beautifully effortless.</p>
             <div class="hero-buttons">
-                <a href="early-access.html" class="btn-primary">Get Started</a>
-                <a href="#demo" class="btn-secondary">See Demo</a>
+                <a href="early-access.html" class="btn-primary">Try it now</a>
+                <a href="#demo" class="btn-secondary">Watch it work</a>
             </div>
         </div>
     </section>
 
     <!-- UI Comparison Section -->
     <section class="ui-comparison">
-        <h2 class="section-title">Cleaner. Smarter. More Intuitive.</h2>
+        <h2 class="section-title">So simple, it feels invisible. So smart, it feels alive.</h2>
         <div class="comparison-grid">
             <div class="comparison-item">
-                <h3>Traditional Spreadsheets</h3>
+                <h3>The old way</h3>
                 <div class="ui-mockup old-ui">
                     <div class="ui-element"></div>
                     <div class="ui-element"></div>
@@ -1015,10 +1043,10 @@
                     <div class="ui-element"></div>
                     <div class="ui-element"></div>
                 </div>
-                <p>Cluttered toolbars, overwhelming menus, steep learning curves. Built for the desktop era.</p>
+                <p>Menus on menus. Buttons everywhere. It wasn't built for you—it was built for 1995.</p>
             </div>
             <div class="comparison-item">
-                <h3>Clerk Spreadsheet</h3>
+                <h3>The new way</h3>
                 <div class="ui-mockup new-ui">
                     <div class="ui-element"></div>
                     <div class="ai-suggestion">💡 AI suggests: =SUM(A1:A10)</div>
@@ -1026,41 +1054,41 @@
                     <div class="ai-suggestion">✨ Pattern detected: Generate forecast?</div>
                     <div class="ui-element"></div>
                 </div>
-                <p>Minimal interface, contextual AI assistance, intuitive interactions. Designed for the AI era.</p>
+                <p>No noise. No friction. Just what you need, exactly when you need it.</p>
             </div>
         </div>
     </section>
 
     <!-- Features Section -->
     <section class="features" id="features">
-        <h2 class="section-title">AI-native from the ground up</h2>
+        <h2 class="section-title">Built for the age of intelligence</h2>
         <div class="features-list">
             <div class="feature">
                 <div class="feature-number">01</div>
                 <div class="feature-content">
                     <h3>Intelligent Interface</h3>
-                    <p>Clean, distraction-free design that adapts to your workflow. No overwhelming toolbars or hidden features—just what you need, when you need it.</p>
+                    <p>It gets out of your way, so you can stay in your flow.</p>
                 </div>
             </div>
             <div class="feature">
                 <div class="feature-number">02</div>
                 <div class="feature-content">
                     <h3>Contextual Suggestions</h3>
-                    <p>AI understands your data and suggests formulas, visualizations, and insights in real-time. No more googling syntax or memorizing functions.</p>
+                    <p>You don't search for answers. They find you.</p>
                 </div>
             </div>
             <div class="feature">
                 <div class="feature-number">03</div>
                 <div class="feature-content">
                     <h3>Natural Language Processing</h3>
-                    <p>Transform plain English into complex calculations. "Show me quarterly growth" becomes instant charts and analysis.</p>
+                    <p>Ask a question. Get a chart. That's it.</p>
                 </div>
             </div>
             <div class="feature">
                 <div class="feature-number">04</div>
                 <div class="feature-content">
                     <h3>Seamless Collaboration</h3>
-                    <p>Built-in sharing, real-time editing, and AI-powered insights that make team collaboration effortless and productive.</p>
+                    <p>Everyone stays on the same page—because the page thinks with you.</p>
                 </div>
             </div>
         </div>
@@ -1069,13 +1097,13 @@
     <!-- Demo Section -->
     <section class="demo" id="demo">
         <div class="demo-container">
-            <h2 class="section-title">See it in action</h2>
-            <p>Experience how AI transforms spreadsheet workflows from tedious to effortless.</p>
+            <h2 class="section-title">Watch it think</h2>
+            <p>This is what happens when spreadsheets actually help.</p>
             <div class="demo-preview">
-                <div class="demo-line demo-ai">→ I notice you're working with sales data. Generate quarterly forecast?</div>
-                <div class="demo-line demo-suggestion">→ Suggested: =FORECAST.LINEAR(Q4, B2:B13, A2:A13)</div>
-                <div class="demo-line demo-result">✓ Forecast generated: $127,450 projected Q4 revenue (+18% growth)</div>
-                <div class="demo-line demo-ai">→ Would you like me to create a visualization for this trend?</div>
+                <div class="demo-line demo-ai">"Looks like you're forecasting. Want a head start?"</div>
+                <div class="demo-line demo-suggestion">Suggested: A forecast formula—already done.</div>
+                <div class="demo-line demo-result">Projected Q4 revenue: $127,450. No math required.</div>
+                <div class="demo-line demo-ai">"Want me to show it to you?"</div>
             </div>
         </div>
     </section>
@@ -1083,16 +1111,16 @@
     <!-- CTA Section -->
     <section class="cta-section">
         <div class="cta-content">
-            <h2>Ready to experience the future?</h2>
-            <p>Join thousands of professionals who are already transforming their data workflows with AI-native spreadsheets.</p>
-            <a href="early-access.html" class="btn-primary">Request Early Access</a>
+            <h2>The future isn't coming. It's already here.</h2>
+            <p>People are already working faster, smarter, better. So can you.</p>
+            <a href="early-access.html" class="btn-primary">Get early access</a>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
         <div class="footer-content">
-            <p>© 2025 Clerk. Reimagining spreadsheets for an AI-native world.</p>
+            <p>© 2025 Clerk. Built for how you think.</p>
         </div>
     </footer>
 
