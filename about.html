@@ -170,10 +170,30 @@
             margin-bottom: 2rem;
             line-height: 1.1;
             letter-spacing: -0.03em;
-            background: linear-gradient(135deg, #ffffff 0%, #a0a0a0 100%);
+        }
+
+        /* Add reusable animated gradient text class */
+        .gradient-text {
+            background: linear-gradient(
+                45deg,
+                #6366f1,
+                #8b5cf6,
+                #ec4899,
+                #f59e0b,
+                #10b981,
+                #6366f1
+            );
+            background-size: 300% 300%;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
+            animation: gradientShift 4s ease infinite;
+            display: inline-block;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
         }
 
         .hero-subtitle {
@@ -520,7 +540,7 @@
             <div class="shape"></div>
         </div>
         <div class="hero-content">
-            <h1>Data, reimagined.</h1>
+            <h1 class="gradient-text">Data, reimagined.</h1>
             <p class="hero-subtitle">This isn't just a new tool. It's a new relationship with data.</p>
         </div>
     </section>
@@ -575,7 +595,7 @@
     <section class="vision">
         <div class="parallax-bg"></div>
         <div class="vision-container">
-            <h2>Built for what's next.</h2>
+            <h2 class="gradient-text">Built for what's next.</h2>
             <p>We're designing for a future where AI and creativity work together—where data doesn't just sit there. It speaks.</p>
             <p>Help us build the future of thinking.</p>
         </div>

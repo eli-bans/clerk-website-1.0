@@ -1001,6 +1001,30 @@
                 display: none;
             }
         }
+
+        /* Add reusable animated gradient text class */
+        .gradient-text {
+            background: linear-gradient(
+                45deg,
+                #6366f1,
+                #8b5cf6,
+                #ec4899,
+                #f59e0b,
+                #10b981,
+                #6366f1
+            );
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 4s ease infinite;
+            display: inline-block;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
     </style>
 </head>
 <body>
@@ -1078,7 +1102,7 @@
 
     <!-- Features Section -->
     <section class="features" id="features">
-        <h2 class="section-title">Built for the age of intelligence</h2>
+        <h2 class="section-title gradient-text">Built for the age of intelligence</h2>
         <div class="features-list">
             <div class="feature">
                 <div class="feature-number">01</div>
@@ -1114,7 +1138,7 @@
     <!-- Demo Section -->
     <section class="demo" id="demo">
         <div class="demo-container">
-            <h2 class="section-title">Watch it think</h2>
+            <h2 class="section-title gradient-text">Watch it think</h2>
             <p>This is what happens when spreadsheets actually help.</p>
             <div class="demo-preview">
                 <div class="demo-line demo-ai">"Looks like you're forecasting. Want a head start?"</div>
@@ -1128,7 +1152,7 @@
     <!-- CTA Section -->
     <section class="cta-section">
         <div class="cta-content">
-            <h2>The future isn't coming. It's already here.</h2>
+            <h2 class="gradient-text">The future isn't coming. It's already here.</h2>
             <p>People are already working faster, smarter, better. So can you.</p>
             <a href="early-access.html" class="btn-primary">Get early access</a>
         </div>
