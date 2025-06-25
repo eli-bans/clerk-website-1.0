@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
     <title>Clerk - Built for how you think, not how Excel works.</title>
     <style>
         * {
@@ -228,13 +228,17 @@
 
         /* Hero Section with enhanced glow */
         .hero {
-            min-height: 100vh;
+            position: relative;
+            width: 100%;
+            height: calc(100vh - 80px); /* Subtract nav height */
+            min-height: 500px; /* Minimum height for mobile */
             display: flex;
             align-items: center;
             justify-content: center;
             text-align: center;
-            padding: 0 2rem;
-            position: relative;
+            padding: 2rem;
+            margin-top: 80px; /* Fixed nav offset */
+            box-sizing: border-box;
         }
 
         .hero-content {
@@ -999,6 +1003,24 @@
 
             .floating-shapes {
                 display: none;
+            }
+            
+            /* Mobile-specific hero adjustments */
+            .hero {
+                height: calc(100vh - 120px); /* Account for mobile nav height */
+                min-height: 400px;
+                padding: 1rem;
+                margin-top: 120px; /* Larger offset for mobile nav */
+            }
+            
+            .hero h1 {
+                font-size: clamp(2rem, 8vw, 3rem);
+                line-height: 1.2;
+            }
+            
+            .hero-subtitle {
+                font-size: 1rem;
+                margin-bottom: 2rem;
             }
         }
 
